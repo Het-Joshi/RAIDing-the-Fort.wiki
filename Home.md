@@ -6,13 +6,13 @@ This GitHub Wiki serves as a technical reference for the RAID Simulation project
 
 ## Table of Contents
 
-1. [[What is RAID?](https://github.com/Het-Joshi/RAIDing-the-Fort/wiki/_new#what-is-raid)](#what-is-raid)
-2. [[RAID Levels Explained](https://github.com/Het-Joshi/RAIDing-the-Fort/wiki/_new#raid-levels-explained)](#raid-levels-explained)
-3. [[Understanding Storage Arrays](https://github.com/Het-Joshi/RAIDing-the-Fort/wiki/_new#understanding-storage-arrays)](#understanding-storage-arrays)
-4. [[Loop Devices](https://github.com/Het-Joshi/RAIDing-the-Fort/wiki/_new#loop-devices)](#loop-devices)
-5. [[RAID Metadata](https://github.com/Het-Joshi/RAIDing-the-Fort/wiki/_new#raid-metadata)](#raid-metadata)
-6. [[Disk Failures and Redundancy](https://github.com/Het-Joshi/RAIDing-the-Fort/wiki/_new#disk-failures-and-redundancy)](#disk-failures-and-redundancy)
-7. [[Attack Simulation](https://github.com/Het-Joshi/RAIDing-the-Fort/wiki/_new#attack-simulation)](#attack-simulation)
+1. [What is RAID?](#what-is-raid)
+2. [RAID Levels Explained](#raid-levels-explained)
+3. [Understanding Storage Arrays](#understanding-storage-arrays)
+4. [Loop Devices](#loop-devices)
+5. [RAID Metadata](#raid-metadata)
+6. [Disk Failures and Redundancy](#disk-failures-and-redundancy)
+7. [Attack Simulation](#attack-simulation)
 
 ---
 
